@@ -36,7 +36,10 @@ output_y = (~reset) & enable & input_a & input_b
 8. OUTPUT FILES
 - digital_controller_output.xlsx
 - digital_controller_output.csv
-- validation_results.xlsx
+- validation_results.csv
 
 9. EVIDENCE
-Simulation screenshot is available in the 05_Evidence folder.
+- digital_controller_simulation.png
+- validation_results.png
+
+Both simulation and validation screenshots are included in this repository.
