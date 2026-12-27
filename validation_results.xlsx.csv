@@ -1,4 +1,0 @@
-test_id,test_case,expected,observed,pass_fail,evidence,,
-T01,Normal Input,1,1,PASS,digital_controller_simulation.png,,
-T02,Missing or empty input,Reject missing input,Not implemented,NOT TESTED,N/A,,
-T03,Constraint violation,Reject invalid input,Not implemented,NOT TESTED,N/A,,
